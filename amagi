@@ -1,0 +1,159 @@
+<VAST version="3.0">
+<Ad id="1166453-1-n" sequence="1">
+<InLine>
+<AdSystem>SpringServe</AdSystem>
+<AdTitle>UberEatsLBand-5797276</AdTitle>
+<Impression id="SpringServe_Impression_1">
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=vast_impression&ip=49.207.246.130&_disyn=1
+&ssid=a2d495a9-145d-454e-afba-cc174f4bfa2e.1708689161190&uuid=3de5e4b2-
+c75e-47db-bc32-5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&d=&size=1920x1080&id=720803&a_cc=rs.30057-
+s.720803-ap.71847-d.1166453-sn.1-cv.721211&cb=3de5e4b2-c75e-47db-bc32-
+5735174f905f&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&timestamp=1708689161191&aid=1249&hc=8300317c38
+e6263f72003a0b546bbc6d&_apssf=30&_ifa=dpid&_pi=353158&_j= ]]>
+</Impression>
+<Creatives>
+<Creative id="721211">
+<Linear>
+<Duration>00:00:30</Duration>
+<TrackingEvents>
+<Tracking event="start">
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=js_start&dtid=1166453&a_cc=rs.30057-
+s.720803-ap.71847-d.1166453-sn.1-
+cv.721211&cb=7920845460776&id=720803&aid=1&d=&w=1920&h=1080&cc=IN&uuid=a2
+d495a9-145d-454e-afba-
+cc174f4bfa2e&pp=&ip=49.207.246.130&_disyn=1&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&uuid=3de5e4b2-c75e-47db-bc32-
+5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&ol=0&hc=8300317c38e6263f72003a0b546bbc6d&_pi=
+353158&_j= ]]>
+</Tracking>
+<Tracking event="firstQuartile">
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=js_first_quartile&dtid=1166453&a_cc=rs.300
+57-s.720803-ap.71847-d.1166453-sn.1-
+cv.721211&cb=7920845460776&id=720803&aid=1&d=&w=1920&h=1080&cc=IN&uuid=a2
+d495a9-145d-454e-afba-
+cc174f4bfa2e&pp=&ip=49.207.246.130&_disyn=1&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&uuid=3de5e4b2-c75e-47db-bc32-
+5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&ol=0&hc=8300317c38e6263f72003a0b546bbc6d&_pi=
+353158&_j= ]]>
+</Tracking>
+<Tracking event="midpoint">
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=js_midpoint&dtid=1166453&a_cc=rs.30057-
+s.720803-ap.71847-d.1166453-sn.1-
+cv.721211&cb=7920845460776&id=720803&aid=1&d=&w=1920&h=1080&cc=IN&uuid=a2
+d495a9-145d-454e-afba-
+cc174f4bfa2e&pp=&ip=49.207.246.130&_disyn=1&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&uuid=3de5e4b2-c75e-47db-bc32-
+5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&ol=0&hc=8300317c38e6263f72003a0b546bbc6d&_pi=
+353158&_j= ]]>
+</Tracking>
+<Tracking event="thirdQuartile">
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=js_third_quartile&dtid=1166453&a_cc=rs.300
+57-s.720803-ap.71847-d.1166453-sn.1-
+cv.721211&cb=7920845460776&id=720803&aid=1&d=&w=1920&h=1080&cc=IN&uuid=a2
+d495a9-145d-454e-afba-
+cc174f4bfa2e&pp=&ip=49.207.246.130&_disyn=1&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&uuid=3de5e4b2-c75e-47db-bc32-
+5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&ol=0&hc=8300317c38e6263f72003a0b546bbc6d&_pi=
+353158&_j= ]]>
+</Tracking>
+<Tracking event="complete">
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=js_complete&dtid=1166453&a_cc=rs.30057-
+s.720803-ap.71847-d.1166453-sn.1-
+cv.721211&cb=7920845460776&id=720803&aid=1&d=&w=1920&h=1080&cc=IN&uuid=a2
+d495a9-145d-454e-afba-
+cc174f4bfa2e&pp=&ip=49.207.246.130&_disyn=1&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&uuid=3de5e4b2-c75e-47db-bc32-
+5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&ol=0&hc=8300317c38e6263f72003a0b546bbc6d&_pi=
+353158&_j= ]]>
+</Tracking>
+</TrackingEvents>
+<VideoClicks>
+<ClickTracking>
+<![CDATA[ https://vid-io-
+sin.springserve.com/vd/i?event=js_click&dtid=1166453&a_cc=rs.30057-
+s.720803-ap.71847-d.1166453-sn.1-
+cv.721211&cb=7409806476164&id=720803&aid=1&d=&w=1920&h=1080&cc=IN&uuid=a2
+d495a9-145d-454e-afba-
+cc174f4bfa2e&pp=&ip=49.207.246.130&_disyn=1&ssid=a2d495a9-145d-454e-afba-
+cc174f4bfa2e.1708689161190&uuid=3de5e4b2-c75e-47db-bc32-
+5735174f905f&did=2b189a65-3dfb-e033-1125-
+37ba9d2b447c&_rcc=bs.170023&ol=0&hc=8300317c38e6263f72003a0b546bbc6d&_pi=
+353158&_j= ]]>
+</ClickTracking>
+</VideoClicks>
+<MediaFiles>
+<MediaFile bitrate="5000" delivery="progressive" height="1080"
+type="video/mp4" width="1920">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797276.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="5000" delivery="progressive" height="720"
+type="video/mp4" width="1280">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797275.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="10000" delivery="progressive" height="1080"
+type="video/mp4" width="1920">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797274.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="2000" delivery="progressive" height="720"
+type="video/mp4" width="1280">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797270.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="640" delivery="progressive" height="360"
+type="video/mp4" width="640">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797273.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="900" delivery="progressive" height="360"
+type="video/mp4" width="640">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797272.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="1200" delivery="progressive" height="480"
+type="video/mp4" width="854">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand-
+5797271.mp4 ]]>
+</MediaFile>
+<MediaFile bitrate="275" delivery="progressive" height="1080"
+type="video/mp4" width="1920">
+<![CDATA[
+https://assets.springserve.com/video_creatives/000/721/211/UberEatsLBand.
+mp4 ]]>
+</MediaFile>
+</MediaFiles>
+</Linear>
+</Creative>
+</Creatives>
+<Extensions>
+<Extension type="springserve">
+<SpringServeIgnoreSequence>1</SpringServeIgnoreSequence>
+<SpringServeCreativeId>8300317c38e6263f72003a0b546bbc6d</SpringServeCreat
+iveId>
+</Extension>
+</Extensions>
+</InLine>
+</Ad>
+</VAST>
